@@ -6,6 +6,7 @@
 ## X-Curse-Project-ID: 881888
 ## X-Wago-ID:  Q6aERa6W
 ## X-WoWI-ID: 26601
+## IconTexture: Interface\AddOns\CustomNames_MRT\Media\Logo.tga
 ## RequiredDeps: MRT, CustomNames
 ## Category-enUS: User Interface
 ## Category-deDE: Benutzerinterface
